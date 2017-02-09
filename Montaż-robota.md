@@ -1,0 +1,1 @@
+#Instrukcja montażu robota miniRyś
