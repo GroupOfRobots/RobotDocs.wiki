@@ -17,6 +17,10 @@ Przy pierwszym uruchomieniu płytki nalezy poczekać aż system utworzy usługe 
 Po poprawnym podłaczenu do sieci należy przejśc w przeglądarce pod adres 192.168.8.1/login w celu podłączenia urzadzenia do zewnętrznej sieci WiFi w naszym przypadku RysNet. Z listy wibieramy SSID sieci RysNet ortaz wpisujemy znane hasło do sieci. Po poprawnym połączaniu płytka BeagleBone powinna być dostepna z poziomu ssh w sieci RysNet. 
 Płytka po podłaczniu do sieci otrzyma adres przydzielony przes dhcp, dlatego należy go sprawdzić w konfiguracji routera i skonfigurowac jako statyczny w panelu ustawień routera. 
 ## Konfiguracja systemu na robocie 
+Po uruchomieniu BeagleBone powinien połączyć się z siecią WiFi RysNet. Należy podłączyć komputer za pomocą którego przeprowadzimy konfigurację równierz do tej sieci. Kolejnym krokiem jest zalogowanie się do systemu operacyjnego na robocie poprzez ssh: 
+ssh root@192.168.1.xxx 
+Następnie kolnujemy repozytorium zawierające wszystkie niezbędne pliki konfiguracyjne 
+git clone https://github.com/GroupOfRobots/RobotConfig
 
 
 
