@@ -1,1 +1,0 @@
-#Konfiguracja środowiska do programowania robotów miniRyś
