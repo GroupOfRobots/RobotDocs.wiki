@@ -24,6 +24,15 @@ klikamy finish i dla pewności możemy skompilować projekt, jak zadziała to do
 Jeżeli zainstalowana przez nas wersja kompilatora będzie się różniła od tej skonfigurowanej w repozytorium to trzeba będzie zmienić śieżki do plików nagłówkowych w ustawieniach kompilacji w menu properties. 
 
 Krok 4: Konfiguracja Remote system 
+Window -> Show View -> Other... i w drzewie Remote Systems -> Remote Systems
+Następnie w nowo powstałej zakładce 
+Local -> New Connection...
+Wybieramy typ Linux i klikamy Next 
+Wpisujemy jak na zrzucie ekranu i klikamy next ???
+Konfigurujemy tak jak na zrzutach ekranu klikając next i na koniec finish 
+Rozwijamy nowo utworzone połączenie i jako nazwę użytkiownika wpisujemy root. 
+
+
 
 Krok 5: Konfiguracja debuggera 
 
