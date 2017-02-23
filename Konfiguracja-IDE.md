@@ -31,10 +31,9 @@ Wybieramy typ Linux i klikamy Next
 Wpisujemy jak na zrzucie ekranu i klikamy next ???
 Konfigurujemy tak jak na zrzutach ekranu klikając next i na koniec finish 
 Rozwijamy nowo utworzone połączenie i jako nazwę użytkiownika wpisujemy root. 
-
-
-
+Po poprawnym połączeniu możemy kompiwać pliki pomiędzy drzwewm lokalnym i zdalnym oraz uruchomić terminal bezpośrednio w oknie eclipse, co ułatwia testowanie programu. 
 Krok 5: Konfiguracja debuggera 
+To do :) 
 
 
 
