@@ -22,6 +22,12 @@ ssh root@192.168.1.xxx
 Następnie kolnujemy repozytorium zawierające wszystkie niezbędne pliki konfiguracyjne 
 git clone https://github.com/GroupOfRobots/RobotConfig
 
+cd RobotConfig
+
+w finalnej wersji powinno być tylko ./cinfig.sh (ale jeszcze tak nie działa) 
+
+
+
 
 
 
