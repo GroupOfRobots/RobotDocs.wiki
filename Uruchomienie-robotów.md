@@ -37,7 +37,7 @@ po czym niezwłocznie wcisnąć przycisk uruchamiania płytki (POWER) BeagleBone
 
 Diody LED na płytce powinny sygnalizować stan bootowania systemu miganiem, po prawidłowym uruchomieniu na diodach LED powinien zostać wyświetlony stan naładowania baterii.
 
-![](https://github.com/GroupOfRobots/RobotDocs/blob/master/img/wiki/bonebuttons.jpg)
+![](https://github.com/GroupOfRobots/RobotDocs/blob/master/img/wiki/boneleds.jpg)
 
 Jeżeli tak się nie stanie należy upewnić się że sieć bezprzewodowa z której korzysta robot jest dostępna. Domyślnie po poprawnym uruchomieniu robot powinien na chwilę uruchomić silniki, po czym przejść w stan oczekiwania. 
 ## Krok 3: Uruchomienie pozostałych komponentów
