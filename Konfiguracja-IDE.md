@@ -11,7 +11,7 @@ Do działania środowiska eclipse wymagana jest java JRE, instalujemy
 
 `sudo apt-get install default-jre`
 
-Krok 2: Instalacja bibliotek i crosskompilatora 
+##Krok 2: Instalacja bibliotek i crosskompilatora 
 
 ` sudo apt-get install gcc-arm-linux-gnueabihf`
 
@@ -21,7 +21,7 @@ i serwera do zdalnego debugowania
 
 ` sudo apt-get install gdbserver`
 
-Krok 3: Import projektu eclipse 
+##Krok 3: Import projektu eclipse 
 Pobieramy repozytorium zawierające kody źródłowe dla robota 
 
 `git clone https://github.com/GroupOfRobots/RobotCore`
@@ -38,7 +38,7 @@ klikamy **finish** i dla pewności możemy skompilować projekt, jak zadziała t
  
 Jeżeli zainstalowana przez nas wersja kompilatora będzie się różniła od tej skonfigurowanej w repozytorium to trzeba będzie zmienić ścieżki do plików nagłówkowych w ustawieniach kompilacji w menu **properties**. 
 
-Krok 4: Konfiguracja Remote System 
+##Krok 4: Konfiguracja Remote System 
 Przechodzimy w menu **Window -> Show View -> Other...** następnie w drzewie **Remote Systems -> Remote Systems**
 
 po czym w nowo powstałej zakładce 
@@ -64,7 +64,7 @@ Rozwijamy nowo utworzone połączenie i jako nazwę użytkownika wpisujemy **roo
 
 Po poprawnym połączeniu możemy kopiować pliki pomiędzy drzewem lokalnym i zdalnym oraz uruchomić terminal bezpośrednio w oknie eclipse (**SSH Terminal-> launch terminal**), co ułatwia testowanie programu. 
 
-Krok 5: Konfiguracja debuggera 
+##Krok 5: Konfiguracja debuggera 
 
 
 
