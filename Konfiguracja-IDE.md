@@ -66,6 +66,31 @@ Po poprawnym połączeniu możemy kopiować pliki pomiędzy drzewem lokalnym i z
 
 ##Krok 5: Konfiguracja debuggera 
 
+Na początku instalujemy debbuger: 
+
+`sudo apt install gdb-multiarch`
+
+
+Następnie w menu przechodzimy do Run->Debug Confifurations
+
+Klikamy dwukrotnie na C/C++ Remote Application
+
+Przechodzimy do zakładki Debugger i w polu GDB debugger wpisujemy /usr/bin/gdb-multiarch
+
+następnie klikamy Browse przy GDB command file i znajdujemy plik na naszym dysku w repozytorium RobotCore/BeagleBone o nazwie .gdbinit, należy zaznaczyć opcję wyświetlania plików ukrytych. 
+
+Następnie przechodzimy do zakładki GDBserver settings i ustawiamy port na 12345.
+
+Następnie w zakładce main ustawiamy remote absolute file patch poprzez Browse na plik binarny, który będziemy debugować (znajduje się on na wcześniej skonfigurowanej i podłączonej przez ssh płytce beaglebone) 
+
+
+Klikamy Close i Save.
+Możemy teraz przejść do debugowania, klikamy na robaczka (ważne żeby uruchomić właściwą konfigurację debugowania).
+
+
+
+
+
 
 
 
