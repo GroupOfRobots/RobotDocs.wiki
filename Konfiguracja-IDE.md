@@ -71,21 +71,37 @@ Na początku instalujemy debbuger:
 `sudo apt install gdb-multiarch`
 
 
-Następnie w menu przechodzimy do Run->Debug Confifurations
+Następnie w menu przechodzimy do **Run->Debug Confifurations**
 
-Klikamy dwukrotnie na C/C++ Remote Application
+![deb1](https://github.com/GroupOfRobots/RobotDocs/blob/master/img/wiki/deb1.png)
 
-Przechodzimy do zakładki Debugger i w polu GDB debugger wpisujemy /usr/bin/gdb-multiarch
-
-następnie klikamy Browse przy GDB command file i znajdujemy plik na naszym dysku w repozytorium RobotCore/BeagleBone o nazwie .gdbinit, należy zaznaczyć opcję wyświetlania plików ukrytych. 
-
-Następnie przechodzimy do zakładki GDBserver settings i ustawiamy port na 12345.
-
-Następnie w zakładce main ustawiamy remote absolute file patch poprzez Browse na plik binarny, który będziemy debugować (znajduje się on na wcześniej skonfigurowanej i podłączonej przez ssh płytce beaglebone) 
+Klikamy dwukrotnie na **C/C++ Remote Application**
 
 
-Klikamy Close i Save.
+![deb2](https://github.com/GroupOfRobots/RobotDocs/blob/master/img/wiki/deb2.png)
+
+Przechodzimy do zakładki **Debugger** i w polu **GDB debugger** wpisujemy **/usr/bin/gdb-multiarch**
+
+
+![deb3](https://github.com/GroupOfRobots/RobotDocs/blob/master/img/wiki/deb3.png)
+
+następnie klikamy **Browse** przy **GDB** command file i znajdujemy plik na naszym dysku w repozytorium **RobotCore/BeagleBone** o nazwie .gdbinit, należy zaznaczyć opcję wyświetlania plików ukrytych. 
+
+![deb4](https://github.com/GroupOfRobots/RobotDocs/blob/master/img/wiki/deb4.png)
+
+Następnie przechodzimy do zakładki **GDBserver** settings i ustawiamy port na 12345.
+
+
+![deb5](https://github.com/GroupOfRobots/RobotDocs/blob/master/img/wiki/deb5.png)
+
+Następnie w zakładce **main** ustawiamy **remote absolute file patch** poprzez **Browse** na plik binarny, który będziemy debugować (znajduje się on na wcześniej skonfigurowanej i podłączonej przez ssh płytce beaglebone) 
+
+![deb6](https://github.com/GroupOfRobots/RobotDocs/blob/master/img/wiki/deb6.png)
+
+Klikamy **Close i Save**
 Możemy teraz przejść do debugowania, klikamy na robaczka (ważne żeby uruchomić właściwą konfigurację debugowania).
+
+![deb7](https://github.com/GroupOfRobots/RobotDocs/blob/master/img/wiki/deb7.png)
 
 
 
