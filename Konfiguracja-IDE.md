@@ -17,10 +17,6 @@ Do działania środowiska eclipse wymagana jest java JRE, instalujemy
 
  `sudo apt-get install g++-arm-linux-gnueabihf`
 
-i serwera do zdalnego debugowania 
-
-` sudo apt-get install gdbserver`
-
 ##Krok 3: Import projektu eclipse 
 Pobieramy repozytorium zawierające kody źródłowe dla robota 
 
